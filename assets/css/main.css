@@ -3032,6 +3032,14 @@ input, select, textarea {
 				top: 0;
 				width: 100%;
 			}
+			
+
+      .spotlights > section > .image.contain {
+      	background-size: contain;
+      	background-repeat: no-repeat;
+      	background-position: center center;
+      	background-color: #CFE0EA; 
+      }
 
 		.spotlights > section > .content {
 			padding: 4em 5em 2em 5em ;
@@ -3130,6 +3138,36 @@ input, select, textarea {
 			}
 
 		}
+
+    .intro-split {
+      	display: flex;
+      	align-items: center;
+      	gap: 4em;
+      }
+      .intro-split .intro-text {
+      	flex: 1;
+      }
+      .headshot img {
+      	width: 24em;
+      	height: 24em;
+      	border-radius: 50%;
+      	object-fit: cover;
+      	border: 4px solid rgba(255, 255, 255, 0.6);
+      	display: block;
+      }
+      
+      /* Tablets and phones: photo above the text, a bit smaller */
+      @media screen and (max-width: 980px) {
+      	.intro-split {
+      		flex-direction: column-reverse;
+      		align-items: flex-start;
+      		gap: 2em;
+      	}
+      	.headshot img {
+      		width: 12em;
+      		height: 12em;
+      	}
+      }
 
 /* Table */
 
